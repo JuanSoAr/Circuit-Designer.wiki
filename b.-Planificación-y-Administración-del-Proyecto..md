@@ -17,5 +17,14 @@
 | 11 | Yo como usuario deseo que en mi interfaz las líneas de conexión sean de colores random |
 | 12 | Yo como usuario deseo una interfaz interactiva para trabajar los antes mencionado|
 
-
 ***
+
+## Descomposición de cada historia de usuario en tareas:
+
+### Historia de usuario 1:
+```
+a. Se crea una tabla en la interfaz por cada población de gladiadores.
+b. Se envía del servidor la información de cada gladiador que va a entrar a la zona de intimidación.
+c. Se muestra en las tablas de la interfaz estas características.
+d. Se muestra el tiempo que tardaron los algoritmos de pathfinding en calcular la ruta para salir de la zona de intimidación.
+```
