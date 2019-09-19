@@ -40,4 +40,41 @@ a.Se deberán implementar las funciones de Drag and Drop para el manejo de las c
 b.Para cada manejo de drag and drop se deberá conectar con la lógica para que me permite instanciar mis nuevas compuertas en el momento de ser arrastradas
 
 ```
+### Historia de usuario 5:
+```
+a.Se debe implementar en el software como en la interfaz funciones que me permita añadir valores iniciales con los cuales las compuertas lógicas puedan trabajar.
+
+```
+### Historia de usuario 6:
+```
+a.Desarrollar en la lógica la manera en la cual se comportará el circuito según sus posibles entradas con lo cual este me de una salida según sus entradas
+```
+### Historia de usuario 7:
+```
+a. Desarrollar en la lógica que un método me permita guardar los circuitos creados
+```
+### Historia de usuario 8:
+```
+a. Desarrollar en lógica una opción la cual me permita guardar el circuito para ser reutilizado cuando lo necesite el usuario 
+```
+### Historia de usuario 9:
+```
+a. Permitir que por medio de Jason exista una persistencia de datos en los cuales pueda utilizar para guardar mis circuitos y ser reutilizados aunque el programa sea cerrado 
+
+```
+### Historia de usuario 10:
+```
+a.Desarrollar en la lógica un método en  el cual se me permita calcular todas las posibles entradas y posibles salidas que tiene mis circuito 
+
+b.Desarrollar en la interfaz la manera en la cual se me permite observar  todos los tipos   comportamiento de dichas compuertas
+
+```
+### Historia de usuario 11:
+```
+a.Desarrollar en la interfaz la opción en la cual todas las interconexiones con el usuario sean de un color random en la interfaz
+```
+### Historia de usuario 12:
+```
+Desarrollar una interfaz fácil de utilizar (que no sea muy tiesa) la cual me permite una mejor experiencia de usuario 
+```
 ```
