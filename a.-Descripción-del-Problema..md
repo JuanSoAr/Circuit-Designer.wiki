@@ -24,3 +24,11 @@ Dentro de las compuertas lógicas que deben ser implementados dentro del program
 ```
 
 Para representar el estado del circuito en memoria se debe **diseñar una lista que permita representar las compuertas y sus interconexiones**, por lo tanto, conforme se agreguen compuertas al software se agrega un nuevo nodo en una matriz enlazada, y este nodo deberá tener las cantidades de enlace convenientes para cada compuerta.
+
+
+***
+<p align="center">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554439121/Tec%20logo.png" width="200"/>
+</p>
+
+***
