@@ -77,4 +77,7 @@ a.Desarrollar en la interfaz la opción en la cual todas las interconexiones con
 ```
 Desarrollar una interfaz fácil de utilizar (que no sea muy tiesa) la cual me permite una mejor experiencia de usuario 
 ```
+<p align="center">
+<img src="https://res.cloudinary.com/dfnxcoxdc/image/upload/v1568863217/Captura_xjmhzv.png" width="200"/>
+</p>
 ```
