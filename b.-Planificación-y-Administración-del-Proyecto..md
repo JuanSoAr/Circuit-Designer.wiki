@@ -23,8 +23,21 @@
 
 ### Historia de usuario 1:
 ```
-a. Se crea una tabla en la interfaz por cada población de gladiadores.
-b. Se envía del servidor la información de cada gladiador que va a entrar a la zona de intimidación.
-c. Se muestra en las tablas de la interfaz estas características.
-d. Se muestra el tiempo que tardaron los algoritmos de pathfinding en calcular la ruta para salir de la zona de intimidación.
+a.Se deben implementar lógica e interfaz para las compuertas(And,Nand,Or,Nor,Not,Xor,Xnor) como las compuertas electronica basicas
+b.Se deben diferenciar las compuertas mediante lógica de cada uno de estos y su forma de trabajar según las posibles entrada
+```
+### Historia de usuario 2:
+```
+a.En la interfaz gráfica se debe introducir un lienzo en el cual crear mis circuitos 
+```
+### Historia de usuario 3:
+```
+a.En la interfaz gráfica se debe introducir un lienzo en el cual crear mis circuitos 
+``` 
+### Historia de usuario 4:
+```
+a.Se deberán implementar las funciones de Drag and Drop para el manejo de las compuertas lógicas en el lienzo en el cual se crean los circuitos
+b.Para cada manejo de drag and drop se deberá conectar con la lógica para que me permite instanciar mis nuevas compuertas en el momento de ser arrastradas
+
+```
 ```
