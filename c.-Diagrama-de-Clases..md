@@ -11,6 +11,7 @@
 </p>
 
 ***
+***
 <p align="center">
-<img src="https://res.cloudinary.com/dfnxcoxdc/image/upload/v1569006192/Captura_y4ai1d.png" width="400"/>
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554439121/Tec%20logo.png" width="200"/>
 </p>
