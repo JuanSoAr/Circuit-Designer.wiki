@@ -80,4 +80,8 @@ Desarrollar una interfaz fácil de utilizar (que no sea muy tiesa) la cual me pe
 <p align="center">
 <img src="https://res.cloudinary.com/dfnxcoxdc/image/upload/v1568863217/Captura_xjmhzv.png" width="1000"/>
 </p>
-```
+
+***
+<p align="center">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554439121/Tec%20logo.png" width="200"/>
+</p>
