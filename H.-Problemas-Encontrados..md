@@ -6,3 +6,8 @@
 | 4 |No guarda ni carga circuitos ya creados  |
 | 5 |Se sobreponen imágenes (conexiones) entre otras conexiones o compuertas
 
+
+***
+<p align="center">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554439121/Tec%20logo.png" width="200"/>
+</p>
