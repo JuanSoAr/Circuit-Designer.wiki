@@ -11,3 +11,12 @@ Este algoritmo recorre una lista enlazada que recibirá una **id** y una **posic
 
 ### darValor
 Este algoritmo recorre una lista enlazada que recibirá una id y una posicion, primero comparara los  id de los componentes de la lista enlazada de listas y le dará un valor ya obtenido de la función obtener valor y se le asignara ala posición de la lista enlazada que fue recibida 
+
+<p align="center">
+<img src="https://res.cloudinary.com/dfnxcoxdc/image/upload/v1569036258/algoritmo-min-e1523301106897_ll6nxx.jpg" width="500"/>
+</p>
+
+***
+<p align="center">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554439121/Tec%20logo.png" width="200"/>
+</p>
